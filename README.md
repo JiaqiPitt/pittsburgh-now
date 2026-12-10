@@ -1,8 +1,7 @@
 # Pittsburgh, Now
 
-A pixel-art map of Oakland, Pittsburgh — Pitt, Carnegie Mellon and the streets between
-them — that runs on the real city's clock. Whatever the hour, season and weather are there
-right now, that is what you see.
+A pixel-art map of Oakland, Pittsburgh that shows the real city's hour, season and weather,
+live.
 
 **[Open the map →](https://pittsburgh-now.pages.dev)**
 
